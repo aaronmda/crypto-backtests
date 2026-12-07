@@ -1,0 +1,39 @@
+Candidate portfolio (one position at a time), 1h bars, 365d
+  train(first 60%)   {'trades': 14, 'win': np.float64(42.9), 'avg': np.float64(-0.322), 'total': np.float64(-4.51), 'mdd': np.float64(6.55), 'lstreak': 4, 'tp_rate': np.float64(35.7)} 2025-11-22..2026-06-20
+  test(last 40%)     {'trades': 12, 'win': np.float64(58.3), 'avg': np.float64(-0.136), 'total': np.float64(-1.63), 'mdd': np.float64(5.13), 'lstreak': 2, 'tp_rate': np.float64(58.3)} 2026-06-20..2026-11-13
+  full               {'trades': 26, 'win': np.float64(50.0), 'avg': np.float64(-0.227), 'total': np.float64(-5.9), 'mdd': np.float64(6.55), 'lstreak': 4, 'tp_rate': np.float64(46.2)} 2025-11-22..2026-11-13
+  no-regime-filter full: {'trades': 78, 'win': np.float64(47.4), 'avg': np.float64(-0.245), 'total': np.float64(-19.11), 'mdd': np.float64(20.07), 'lstreak': 6, 'tp_rate': np.float64(44.9)}
+  ZERO fees/slip full (gross edge): {'trades': 26, 'win': np.float64(57.7), 'avg': np.float64(0.148), 'total': np.float64(3.84), 'mdd': np.float64(4.89), 'lstreak': 3, 'tp_rate': np.float64(46.2)}
+  taker-entry-equivalent fees (0.9/0.9): {'trades': 26, 'win': np.float64(46.2), 'avg': np.float64(-0.361), 'total': np.float64(-9.4), 'mdd': np.float64(9.4), 'lstreak': 4, 'tp_rate': np.float64(46.2)}
+
+Quarterly walk-forward (fixed params, never refit):
+  Q1 2025-11-22..2026-02-13 {'trades': 6, 'win': np.float64(16.7), 'avg': np.float64(-0.79), 'total': np.float64(-4.74), 'mdd': np.float64(4.74), 'lstreak': 3, 'tp_rate': np.float64(16.7)}
+  Q2 2026-02-13..2026-05-15 {'trades': 7, 'win': np.float64(57.1), 'avg': np.float64(-0.068), 'total': np.float64(-0.47), 'mdd': np.float64(2.14), 'lstreak': 2, 'tp_rate': np.float64(42.9)}
+  Q3 2026-05-15..2026-08-14 {'trades': 6, 'win': np.float64(66.7), 'avg': np.float64(0.315), 'total': np.float64(1.89), 'mdd': np.float64(1.12), 'lstreak': 1, 'tp_rate': np.float64(66.7)}
+  Q4 2026-08-14..2026-11-13 {'trades': 7, 'win': np.float64(57.1), 'avg': np.float64(-0.377), 'total': np.float64(-2.64), 'mdd': np.float64(4.96), 'lstreak': 2, 'tp_rate': np.float64(57.1)}
+
+Parameter sensitivity on TEST (neighbors of base):
+  r: 25: n=6 tot=$4.85 avg=0.809 | 30: n=12 tot=$-1.63 avg=-0.136 | 35: n=19 tot=$-6.74 avg=-0.355
+  k: 1.5: n=12 tot=$-1.41 avg=-0.118 | 2.0: n=12 tot=$-1.63 avg=-0.136 | 2.5: n=9 tot=$1.58 avg=0.175
+  d: 0.0: n=14 tot=$-2.88 avg=-0.205 | 0.005: n=12 tot=$-1.63 avg=-0.136 | 0.01: n=9 tot=$4.11 avg=0.457
+  tp: 0.025: n=12 tot=$0.27 avg=0.023 | 0.035: n=12 tot=$-1.63 avg=-0.136 | 0.05: n=12 tot=$-0.79 avg=-0.066
+  sl: 0.05: n=12 tot=$-0.75 avg=-0.063 | 0.08: n=12 tot=$-1.63 avg=-0.136 | 0.12: n=12 tot=$-2.48 avg=-0.206
+  hold: 24: n=15 tot=$-5.23 avg=-0.349 | 72: n=12 tot=$-1.63 avg=-0.136 | 120: n=11 tot=$-4.6 avg=-0.418
+
+Stricter variant (r=25,k=2.5,d=0.01,tp=0.035,sl=0.08,hold=72) -- NOTE chosen after seeing test sensitivity, so test is contaminated
+  train {'trades': 3, 'win': np.float64(33.3), 'avg': np.float64(-0.36), 'total': np.float64(-1.08), 'mdd': np.float64(1.79), 'lstreak': 2, 'tp_rate': np.float64(33.3)}
+  test {'trades': 4, 'win': np.float64(100.0), 'avg': np.float64(0.789), 'total': np.float64(3.15), 'mdd': np.float64(0.0), 'lstreak': 0, 'tp_rate': np.float64(100.0)}
+  full {'trades': 7, 'win': np.float64(71.4), 'avg': np.float64(0.281), 'total': np.float64(1.97), 'mdd': np.float64(1.79), 'lstreak': 2, 'tp_rate': np.float64(71.4)}
+  Q1 {'trades': 1, 'win': np.float64(0.0), 'avg': np.float64(-0.635), 'total': np.float64(-0.63), 'mdd': np.float64(0.63), 'lstreak': 1, 'tp_rate': np.float64(0.0)}
+  Q2 {'trades': 2, 'win': np.float64(50.0), 'avg': np.float64(-0.226), 'total': np.float64(-0.45), 'mdd': np.float64(1.18), 'lstreak': 1, 'tp_rate': np.float64(50.0)}
+  Q3 {'trades': 1, 'win': np.float64(100.0), 'avg': np.float64(0.76), 'total': np.float64(0.76), 'mdd': np.float64(0.0), 'lstreak': 0, 'tp_rate': np.float64(100.0)}
+  Q4 {'trades': 3, 'win': np.float64(100.0), 'avg': np.float64(0.779), 'total': np.float64(2.34), 'mdd': np.float64(0.0), 'lstreak': 0, 'tp_rate': np.float64(100.0)}
+  gross (no fees): {'trades': 7, 'win': np.float64(71.4), 'avg': np.float64(0.671), 'total': np.float64(4.69), 'mdd': np.float64(0.91), 'lstreak': 2, 'tp_rate': np.float64(71.4)}
+                   signal     pair reason       pnl    equity
+2025-12-05 09:00:00+00:00 AVAX-USD   TIME -0.634967 30.135033
+2026-03-18 12:00:00+00:00 AVAX-USD   TIME -1.159365 28.975668
+2026-04-07 00:00:00+00:00 AVAX-USD     TP  0.715742 29.691411
+2026-07-11 23:00:00+00:00 AVAX-USD     TP  0.733422 30.424833
+2026-08-18 02:00:00+00:00  SUI-USD     TP  0.751539 31.176372
+2026-09-23 14:00:00+00:00 LINK-USD     TP  0.770103 31.946475
+2026-10-02 18:00:00+00:00 LINK-USD     TP  0.789126 32.735600
