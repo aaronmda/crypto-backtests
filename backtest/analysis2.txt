@@ -1,0 +1,214 @@
+=== Market context: buy&hold over test period is separate; ===
+
+## capitulation g=21600 params={"drop": 0.06, "r": 25, "d": 0.01, "tp": 0.1, "sl": 0.08, "hold": 8}
+  TRAIN all-pairs total $65.63 over 115 trades | TEST all-pairs total $-72.37 over 86 trades
+    pair  trades  win    avg  total   mdd  lstreak  tp_rate
+DOGE-USD       9 44.4 -0.603  -5.43  7.01        2     11.1
+ XLM-USD       4 25.0 -1.187  -4.75  6.18        3      0.0
+ BTC-USD       7 28.6 -0.565  -3.95  6.14        4      0.0
+ ETH-USD      11 18.2 -1.064 -11.70 14.03        5     18.2
+ SOL-USD      10 40.0 -1.029 -10.29 11.44        4      0.0
+ XRP-USD       9 44.4 -0.381  -3.43  5.55        2     11.1
+AVAX-USD       8 37.5 -0.894  -7.16 10.27        3     12.5
+LINK-USD       7 28.6 -0.995  -6.96 10.15        5     14.3
+ SUI-USD      11 27.3 -0.998 -10.98 14.25        7      9.1
+ ADA-USD      10 30.0 -0.772  -7.72 11.57        6     10.0
+
+## mr_regime g=21600 params={"r": 30, "k": 2.5, "d": 0.0, "tp": 0.1, "sl": 0.03, "hold": 20}
+  TRAIN all-pairs total $7.43 over 54 trades | TEST all-pairs total $-2.63 over 17 trades
+    pair  trades   win    avg  total  mdd  lstreak  tp_rate
+DOGE-USD       3  66.7 -0.214  -0.64 1.40        1      0.0
+ XLM-USD       0   NaN    NaN   0.00 0.00        0      NaN
+ BTC-USD       1 100.0  0.451   0.45 0.00        0      0.0
+ ETH-USD       3   0.0 -0.895  -2.68 2.68        3      0.0
+ SOL-USD       2   0.0 -1.338  -2.68 2.68        2      0.0
+ XRP-USD       2  50.0 -0.473  -0.95 1.37        1      0.0
+AVAX-USD       1 100.0  2.740   2.74 0.00        0    100.0
+LINK-USD       2  50.0  0.625   1.25 1.37        1     50.0
+ SUI-USD       2  50.0  0.625   1.25 1.37        1     50.0
+ ADA-USD       1   0.0 -1.368  -1.37 1.37        1      0.0
+
+## capitulation g=900 params={"drop": 0.06, "r": 25, "d": 0.01, "tp": 0.05, "sl": 0.08, "hold": 24}
+  TRAIN all-pairs total $-2.42 over 82 trades | TEST all-pairs total $-3.99 over 35 trades
+    pair  trades  win    avg  total  mdd  lstreak  tp_rate
+DOGE-USD       5 40.0 -0.160  -0.80 1.10        2      0.0
+ XLM-USD       5 20.0 -0.438  -2.19 2.19        2      0.0
+ BTC-USD       0  NaN    NaN   0.00 0.00        0      NaN
+ ETH-USD       2 50.0 -0.190  -0.38 0.80        1      0.0
+ SOL-USD       3 33.3  0.055   0.17 1.05        2     33.3
+ XRP-USD       2  0.0 -0.783  -1.57 1.57        2      0.0
+AVAX-USD       3 33.3  0.050   0.15 0.66        2      0.0
+LINK-USD       2  0.0 -0.900  -1.80 1.80        2      0.0
+ SUI-USD       7 71.4  0.417   2.92 1.59        2     42.9
+ ADA-USD       6 33.3 -0.081  -0.49 1.04        2     16.7
+
+## donchian_trend g=21600 params={"n": 55, "tp": 0.1, "sl": 0.08, "hold": 20}
+  TRAIN all-pairs total $-5.65 over 263 trades | TEST all-pairs total $-50.19 over 98 trades
+    pair  trades  win    avg  total  mdd  lstreak  tp_rate
+DOGE-USD       8 37.5 -0.261  -2.09 6.79        3     37.5
+ XLM-USD       9 22.2 -0.784  -7.05 8.28        4     22.2
+ BTC-USD      14 35.7 -0.475  -6.65 6.70        3      7.1
+ ETH-USD       9 11.1 -1.049  -9.44 9.44        6      0.0
+ SOL-USD      11 36.4 -0.518  -5.70 9.49        5     18.2
+ XRP-USD       8 25.0 -0.612  -4.90 6.81        3     12.5
+AVAX-USD      10 40.0 -0.688  -6.88 6.95        3     20.0
+LINK-USD      13 38.5 -0.326  -4.24 9.21        5     30.8
+ SUI-USD      11 45.5 -0.108  -1.18 7.26        4     45.5
+ ADA-USD       5 40.0 -0.411  -2.06 3.39        1     40.0
+
+## mr_regime g=3600 params={"r": 30, "k": 2.0, "d": 0.005, "tp": 0.035, "sl": 0.08, "hold": 72}
+  TRAIN all-pairs total $-10.93 over 35 trades | TEST all-pairs total $3.59 over 35 trades
+    pair  trades   win    avg  total  mdd  lstreak  tp_rate
+DOGE-USD       4  75.0  0.347   1.39 0.58        1     50.0
+ XLM-USD       6  50.0 -0.386  -2.32 3.08        2     50.0
+ BTC-USD       2  50.0 -0.049  -0.10 0.27        1      0.0
+ ETH-USD       1   0.0 -0.114  -0.11 0.11        1      0.0
+ SOL-USD       3  66.7  0.273   0.82 0.69        1     66.7
+ XRP-USD       2  50.0  0.072   0.14 0.60        1     50.0
+AVAX-USD       5  60.0 -0.046  -0.23 2.02        1     60.0
+LINK-USD       2 100.0  0.769   1.54 0.00        0    100.0
+ SUI-USD       5  80.0  0.401   2.00 1.04        1     80.0
+ ADA-USD       5  60.0  0.092   0.46 1.18        1     60.0
+
+## mr_regime g=900 params={"r": 25, "k": 2.0, "d": 0.0, "tp": 0.019, "sl": 0.05, "hold": 72}
+  TRAIN all-pairs total $-13.46 over 51 trades | TEST all-pairs total $-7.40 over 43 trades
+    pair  trades   win    avg  total  mdd  lstreak  tp_rate
+DOGE-USD       4  50.0  0.004   0.02 0.53        2     50.0
+ XLM-USD       6  33.3 -0.274  -1.65 2.17        4     33.3
+ BTC-USD       2   0.0 -0.359  -0.72 0.72        2      0.0
+ ETH-USD       3  66.7  0.041   0.12 0.42        1     66.7
+ SOL-USD       4  25.0 -0.247  -0.99 1.25        3     25.0
+ XRP-USD       5  40.0 -0.239  -1.19 1.71        3     40.0
+AVAX-USD       8  50.0 -0.288  -2.30 2.85        3     50.0
+LINK-USD       4  50.0 -0.203  -0.81 1.26        1     50.0
+ SUI-USD       5  40.0 -0.086  -0.43 0.83        2     40.0
+ ADA-USD       2 100.0  0.274   0.55 0.00        0    100.0
+
+## capitulation g=3600 params={"drop": 0.1, "r": 20, "d": 0.01, "tp": 0.035, "sl": 0.05, "hold": 24}
+  TRAIN all-pairs total $-15.81 over 39 trades | TEST all-pairs total $1.52 over 2 trades
+    pair  trades   win  avg  total  mdd  lstreak  tp_rate
+DOGE-USD       0   NaN  NaN   0.00  0.0        0      NaN
+ XLM-USD       0   NaN  NaN   0.00  0.0        0      NaN
+ BTC-USD       0   NaN  NaN   0.00  0.0        0      NaN
+ ETH-USD       0   NaN  NaN   0.00  0.0        0      NaN
+ SOL-USD       0   NaN  NaN   0.00  0.0        0      NaN
+ XRP-USD       0   NaN  NaN   0.00  0.0        0      NaN
+AVAX-USD       0   NaN  NaN   0.00  0.0        0      NaN
+LINK-USD       0   NaN  NaN   0.00  0.0        0      NaN
+ SUI-USD       1 100.0 0.76   0.76  0.0        0    100.0
+ ADA-USD       1 100.0 0.76   0.76  0.0        0    100.0
+
+## pb_regime g=21600 params={"rmin": 40, "tp": 0.1, "sl": 0.05, "hold": 20}
+  TRAIN all-pairs total $-97.10 over 413 trades | TEST all-pairs total $-80.33 over 134 trades
+    pair  trades  win    avg  total   mdd  lstreak  tp_rate
+DOGE-USD      12 33.3 -0.153  -1.84  4.10        3     25.0
+ XLM-USD      13 46.2 -0.240  -3.12  9.79        5     30.8
+ BTC-USD      14 14.3 -0.709  -9.93  9.93        7      0.0
+ ETH-USD      17 23.5 -0.541  -9.19  9.19        5      5.9
+ SOL-USD      12 16.7 -0.900 -10.80 11.13        8      8.3
+ XRP-USD      14 14.3 -0.872 -12.20 12.20        7      7.1
+AVAX-USD      11 36.4 -0.146  -1.61  6.95        4     27.3
+LINK-USD      15 26.7 -0.662  -9.94 10.71        5     13.3
+ SUI-USD      13 23.1 -0.796 -10.35 11.66        8     15.4
+ ADA-USD      13 15.4 -0.873 -11.35 11.35        4     15.4
+
+## donchian_trend g=3600 params={"n": 55, "tp": 0.05, "sl": 0.03, "hold": 72}
+  TRAIN all-pairs total $-119.74 over 290 trades | TEST all-pairs total $-76.36 over 228 trades
+    pair  trades  win    avg  total   mdd  lstreak  tp_rate
+DOGE-USD      21 38.1 -0.322  -6.77  6.77        5     38.1
+ XLM-USD      20 30.0 -0.436  -8.73 10.10        6     30.0
+ BTC-USD      23 21.7 -0.464 -10.67 10.67        9     13.0
+ ETH-USD      20 25.0 -0.437  -8.75  9.59        8     25.0
+ SOL-USD      24 25.0 -0.552 -13.24 13.24        7     20.8
+ XRP-USD      20 50.0 -0.070  -1.39  5.91        5     50.0
+AVAX-USD      23 43.5 -0.196  -4.51  5.42        3     43.5
+LINK-USD      26 26.9 -0.433 -11.25 11.25        7     26.9
+ SUI-USD      25 52.0 -0.016  -0.41  4.50        3     48.0
+ ADA-USD      26 34.6 -0.409 -10.64 13.12        8     34.6
+
+## pb_regime g=3600 params={"rmin": 50, "tp": 0.05, "sl": 0.03, "hold": 72}
+  TRAIN all-pairs total $-135.13 over 348 trades | TEST all-pairs total $-117.16 over 255 trades
+    pair  trades  win    avg  total   mdd  lstreak  tp_rate
+DOGE-USD      23 21.7 -0.617 -14.19 14.19        7     17.4
+ XLM-USD      24 37.5 -0.364  -8.73 11.21        5     33.3
+ BTC-USD      23 30.4 -0.381  -8.76  8.76        6     13.0
+ ETH-USD      27 18.5 -0.544 -14.69 14.69        6     11.1
+ SOL-USD      25 24.0 -0.480 -11.99 11.99        6     20.0
+ XRP-USD      25 16.0 -0.641 -16.04 16.04        8     16.0
+AVAX-USD      26 34.6 -0.362  -9.40 10.62        6     34.6
+LINK-USD      27 29.6 -0.431 -11.64 11.64        7     29.6
+ SUI-USD      28 32.1 -0.442 -12.39 13.60        5     32.1
+ ADA-USD      27 37.0 -0.346  -9.33 11.81        7     37.0
+
+## donchian_trend g=900 params={"n": 55, "tp": 0.035, "sl": 0.08, "hold": 72}
+  TRAIN all-pairs total $-257.47 over 1116 trades | TEST all-pairs total $-206.68 over 729 trades
+    pair  trades  win    avg  total   mdd  lstreak  tp_rate
+DOGE-USD      67 29.9 -0.338 -22.61 22.61       11     22.4
+ XLM-USD      68 38.2 -0.250 -17.03 17.22        7     33.8
+ BTC-USD      88 13.6 -0.264 -23.19 23.19       30      9.1
+ ETH-USD      74 21.6 -0.264 -19.53 19.53       19     13.5
+ SOL-USD      75 25.3 -0.297 -22.25 22.25       22     18.7
+ XRP-USD      77 35.1 -0.247 -19.01 19.01       12     29.9
+AVAX-USD      65 36.9 -0.293 -19.07 19.35       13     30.8
+LINK-USD      72 27.8 -0.312 -22.50 22.50       14     20.8
+ SUI-USD      68 39.7 -0.275 -18.71 18.71        5     29.4
+ ADA-USD      75 33.3 -0.304 -22.78 22.85        9     30.7
+
+## pb_regime g=900 params={"rmin": 50, "tp": 0.035, "sl": 0.03, "hold": 72}
+  TRAIN all-pairs total $-266.38 over 1239 trades | TEST all-pairs total $-204.40 over 847 trades
+    pair  trades  win    avg  total   mdd  lstreak  tp_rate
+DOGE-USD      82 29.3 -0.281 -23.00 23.11       20     22.0
+ XLM-USD      69 36.2 -0.258 -17.81 18.57        6     30.4
+ BTC-USD      91 15.4 -0.246 -22.35 22.35       20      9.9
+ ETH-USD      86 20.9 -0.243 -20.90 20.96       20     11.6
+ SOL-USD      83 26.5 -0.226 -18.78 18.92       13     20.5
+ XRP-USD      85 32.9 -0.244 -20.78 20.86       13     28.2
+AVAX-USD      92 32.6 -0.244 -22.40 22.69       11     29.3
+LINK-USD      81 33.3 -0.207 -16.80 16.80       12     24.7
+ SUI-USD      95 37.9 -0.225 -21.41 21.41       13     32.6
+ ADA-USD      83 38.6 -0.243 -20.17 20.62        8     36.1
+
+=== per pair/strat/tf best TRAIN params (>=10 trades) -> TEST ===
+    pair     g          strat  trades_tr  total_tr  trades_te  win_te  avg_te  total_te  mdd_te  lstreak_te                                                                  params
+ SUI-USD 21600 donchian_trend         27     23.63         11    54.5  -0.209     -2.30    7.30           4                           {"n": 55, "tp": 0.06, "sl": 0.08, "hold": 20}
+AVAX-USD 21600      pb_regime         38     21.23         11    36.4  -0.340     -3.74    8.08           4                         {"rmin": 40, "tp": 0.1, "sl": 0.08, "hold": 20}
+LINK-USD 21600   capitulation         14     20.42         10    30.0  -0.493     -4.93    9.13           4    {"drop": 0.06, "r": 25, "d": 0.01, "tp": 0.1, "sl": 0.05, "hold": 8}
+ XLM-USD 21600 donchian_trend         25     16.56          9    22.2  -0.701     -6.31    7.43           4                            {"n": 55, "tp": 0.1, "sl": 0.05, "hold": 20}
+ SUI-USD 21600   capitulation         15     13.77         19    21.1  -0.815    -15.48   19.21          13    {"drop": 0.06, "r": 25, "d": 0.0, "tp": 0.1, "sl": 0.05, "hold": 20}
+ ETH-USD 21600   capitulation         12     13.61         10    40.0  -0.727     -7.27   10.80           3    {"drop": 0.1, "r": 25, "d": 0.01, "tp": 0.1, "sl": 0.08, "hold": 20}
+ ADA-USD 21600   capitulation         14     12.62         12    41.7  -0.819     -9.82   14.41           6     {"drop": 0.06, "r": 25, "d": 0.0, "tp": 0.1, "sl": 0.08, "hold": 8}
+DOGE-USD 21600   capitulation         16     12.40         12    58.3  -0.284     -3.41    6.51           2     {"drop": 0.06, "r": 25, "d": 0.0, "tp": 0.1, "sl": 0.08, "hold": 8}
+DOGE-USD 21600 donchian_trend         35     12.38         11    54.5   0.129      1.42    4.81           2                           {"n": 20, "tp": 0.06, "sl": 0.08, "hold": 20}
+AVAX-USD 21600   capitulation         10     11.34          4    50.0  -0.257     -1.03    4.16           2     {"drop": 0.15, "r": 25, "d": 0.0, "tp": 0.1, "sl": 0.05, "hold": 8}
+ XRP-USD 21600      mr_regime         20     11.20          6    33.3   0.176      1.05    3.03           2      {"r": 35, "k": 2.0, "d": 0.005, "tp": 0.1, "sl": 0.03, "hold": 20}
+ BTC-USD 21600   capitulation         10     10.19         11    27.3  -0.680     -7.48    7.48           4    {"drop": 0.06, "r": 25, "d": 0.0, "tp": 0.1, "sl": 0.05, "hold": 20}
+ ETH-USD 21600 donchian_trend         29      8.45          9    11.1  -0.913     -8.22    8.22           6                           {"n": 55, "tp": 0.06, "sl": 0.05, "hold": 20}
+ XRP-USD 21600 donchian_trend         27      7.89          8    25.0  -0.612     -4.90    6.81           3                            {"n": 55, "tp": 0.1, "sl": 0.08, "hold": 20}
+ SOL-USD 21600   capitulation         13      7.52         17    35.3  -0.537     -9.13    9.89           3     {"drop": 0.06, "r": 25, "d": 0.0, "tp": 0.1, "sl": 0.08, "hold": 8}
+ XLM-USD 21600   capitulation         10      7.50          4    25.0  -1.187     -4.75    6.18           3    {"drop": 0.06, "r": 25, "d": 0.01, "tp": 0.1, "sl": 0.08, "hold": 8}
+ SUI-USD 21600      mr_regime         10      6.72          5    40.0  -0.309     -1.55    6.13           3         {"r": 35, "k": 2.5, "d": 0.0, "tp": 0.1, "sl": 0.08, "hold": 8}
+ BTC-USD 21600      mr_regime         11      5.04          3    33.3  -0.129     -0.39    0.71           1       {"r": 35, "k": 2.0, "d": 0.0, "tp": 0.06, "sl": 0.08, "hold": 20}
+ SUI-USD   900   capitulation         14      4.04          7    85.7   0.874      6.12    0.25           1  {"drop": 0.06, "r": 25, "d": 0.01, "tp": 0.05, "sl": 0.08, "hold": 72}
+ SUI-USD  3600 donchian_trend         36      3.04         33    75.8  -0.144     -4.77    5.19           2                          {"n": 55, "tp": 0.025, "sl": 0.08, "hold": 72}
+ XLM-USD   900   capitulation         13      2.81          6    16.7  -0.617     -3.70    3.70           3   {"drop": 0.06, "r": 25, "d": 0.0, "tp": 0.05, "sl": 0.08, "hold": 24}
+LINK-USD 21600 donchian_trend         42      2.39         17    41.2  -0.357     -6.07   11.04           4                            {"n": 20, "tp": 0.1, "sl": 0.08, "hold": 20}
+AVAX-USD 21600      mr_regime         12      2.38          1     0.0  -1.562     -1.56    1.56           1      {"r": 30, "k": 2.0, "d": 0.005, "tp": 0.1, "sl": 0.08, "hold": 20}
+ XRP-USD 21600   capitulation         13      1.28         10    60.0  -0.269     -2.69    7.48           1  {"drop": 0.06, "r": 25, "d": 0.01, "tp": 0.06, "sl": 0.08, "hold": 20}
+ XLM-USD 21600      mr_regime         14      1.24          1     0.0  -1.368     -1.37    1.37           1        {"r": 35, "k": 2.5, "d": 0.0, "tp": 0.1, "sl": 0.03, "hold": 20}
+ ETH-USD   900   capitulation         10      1.18          2    50.0  -0.190     -0.38    0.80           1  {"drop": 0.06, "r": 25, "d": 0.01, "tp": 0.05, "sl": 0.05, "hold": 24}
+ XLM-USD   900      mr_regime         11     -0.12         11    18.2  -0.572     -6.29    6.29           5    {"r": 30, "k": 2.0, "d": 0.005, "tp": 0.035, "sl": 0.08, "hold": 72}
+ ETH-USD 21600      mr_regime         12     -0.34          3     0.0  -1.277     -3.83    3.83           3        {"r": 35, "k": 2.5, "d": 0.0, "tp": 0.1, "sl": 0.05, "hold": 20}
+DOGE-USD  3600   capitulation         10     -0.46          2   100.0   0.459      0.92    0.00           0 {"drop": 0.06, "r": 20, "d": 0.01, "tp": 0.025, "sl": 0.05, "hold": 72}
+ SOL-USD  3600   capitulation         13     -0.91          5   100.0   0.278      1.39    0.00           0  {"drop": 0.06, "r": 20, "d": 0.0, "tp": 0.019, "sl": 0.03, "hold": 24}
+ ADA-USD  3600   capitulation         10     -1.07          1   100.0   0.760      0.76    0.00           0  {"drop": 0.1, "r": 25, "d": 0.01, "tp": 0.035, "sl": 0.03, "hold": 24}
+ XLM-USD  3600   capitulation         13     -1.08         11    81.8  -0.145     -1.60    2.61           1  {"drop": 0.06, "r": 25, "d": 0.0, "tp": 0.019, "sl": 0.05, "hold": 72}
+ XLM-USD  3600      mr_regime         11     -1.14         15    53.3  -0.542     -8.12    8.12           3      {"r": 35, "k": 2.0, "d": 0.0, "tp": 0.025, "sl": 0.08, "hold": 72}
+ XRP-USD   900   capitulation         10     -1.18          5    20.0  -0.883     -4.42    4.42           3  {"drop": 0.06, "r": 25, "d": 0.0, "tp": 0.025, "sl": 0.03, "hold": 24}
+ SOL-USD   900   capitulation         10     -1.28          3    66.7   0.181      0.54    0.37           1 {"drop": 0.06, "r": 25, "d": 0.01, "tp": 0.025, "sl": 0.08, "hold": 72}
+LINK-USD  3600      mr_regime         10     -1.36         12    75.0   0.066      0.79    3.73           2      {"r": 35, "k": 2.0, "d": 0.0, "tp": 0.035, "sl": 0.08, "hold": 72}
+ SUI-USD   900      mr_regime         12     -1.53         11    45.5  -0.103     -1.13    2.45           2      {"r": 30, "k": 2.5, "d": 0.0, "tp": 0.035, "sl": 0.03, "hold": 72}
+ SOL-USD   900      mr_regime         11     -1.87          7    28.6  -0.288     -2.01    2.01           2    {"r": 35, "k": 2.5, "d": 0.005, "tp": 0.035, "sl": 0.05, "hold": 72}
+LINK-USD 21600      pb_regime         50     -1.87         23    17.4  -0.511    -11.74   11.74          10                          {"rmin": 50, "tp": 0.1, "sl": 0.03, "hold": 8}
+LINK-USD   900   capitulation         16     -2.15          5    60.0  -0.219     -1.10    2.48           2  {"drop": 0.06, "r": 25, "d": 0.0, "tp": 0.025, "sl": 0.08, "hold": 24}
+
+fraction of per-pair train winners that stayed positive in test: 0.11538461538461539 n= 26
